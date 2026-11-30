@@ -163,25 +163,10 @@ motto = "Learn • Build • Innovate 🚀"
 
 </p>
 
----
-
-# 💡 Quote
-
-<div align="center">
-
-### 🚀 *"The expert in anything was once a beginner."*
-
-*"Learn continuously. Build consistently. Share confidently."*
-
-</div>
 
 ---
-
-<div align="center">
 
 ### ⭐ Thanks for visiting my profile!
-
-If you like my projects, don't forget to **⭐ star** them!
 
 </div>
 
